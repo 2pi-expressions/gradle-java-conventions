@@ -2,6 +2,7 @@
 
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue)](LICENSE)
 [![Build checks](https://github.com/2pi-expressions/gradle-java-conventions/actions/workflows/check.yml/badge.svg)](https://github.com/2pi-expressions/gradle-java-conventions/actions/workflows/check.yml)
+[![Gradle Plugin Portal](https://img.shields.io/gradle-plugin-portal/v/com.2pi-expressions.java-quality?label=Gradle%20Plugin%20Portal)](https://plugins.gradle.org/plugin/com.2pi-expressions.java-quality)
 
 A Java build should check the same things locally and in continuous integration. This build supplies reusable
 Gradle plugins for the checks the 2π Java projects share, including compiler warnings, documentation, static
