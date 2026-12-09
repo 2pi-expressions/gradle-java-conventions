@@ -1,0 +1,32 @@
+<!--
+SPDX-FileCopyrightText: 2026 The Gradle Java Conventions Authors
+
+SPDX-License-Identifier: Apache-2.0
+-->
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Gradle Java Conventions reference</title>
+</head>
+<body>
+  <main>
+    <h1>Gradle Java Conventions</h1>
+    <p>The plugin IDs select the build behavior. Apply the conventions to the
+      Gradle project where the related checks should run.</p>
+    <dl>
+      <dt><code>com.2pi-expressions.java-quality</code></dt>
+      <dd>Configures the Java toolchain, compiler diagnostics, JSpecify,
+        static analysis, JavaDoc validation, tests, and coverage.</dd>
+      <dt><code>com.2pi-expressions.java-supply-chain</code></dt>
+      <dd>Generates CycloneDX dependency and license inventories.</dd>
+      <dt><code>com.2pi-expressions.java-native-cli</code></dt>
+      <dd>Builds and qualifies GraalVM Native Image commands, including
+        CLI-launched graphical tools.</dd>
+    </dl>
+    <p>The version-matched source JAR contains the Kotlin Gradle implementation.
+      Apply the plugin IDs through the normal Gradle plugin mechanism.</p>
+  </main>
+</body>
+</html>
