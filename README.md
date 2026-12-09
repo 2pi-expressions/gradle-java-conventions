@@ -137,6 +137,18 @@ Run Gradle from the gradle-java-conventions checkout.
 
 ## Consumer setup
 
+In the Java project's `build.gradle.kts`, apply the quality plugin. Use a version listed on the
+[Gradle Plugin Portal](https://plugins.gradle.org/plugin/com.2pi-expressions.java-quality).
+
+```kotlin
+plugins {
+    id("com.2pi-expressions.java-quality") version "VERSION"
+}
+```
+
+Run `./gradlew check` to run the configured checks, or `./gradlew verifyAnalyzerStandings` to run the
+aggregate PMD and SpotBugs gate. The plugin brings in the Java Quality Gates profiles and report verifier.
+
 The plugins load in Gradle 9.9.1 on Java 17 or newer. The Java quality convention uses a JDK 25
 toolchain for compilation and analysis. Set `options.release` to 17 when the application targets Java 17. Analyzer
 profiles and default dependency versions come with the plugin. A consumer can
