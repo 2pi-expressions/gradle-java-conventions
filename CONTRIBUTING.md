@@ -8,7 +8,7 @@ Contributions submitted for inclusion are offered under Apache-2.0 under
 the terms of [the project license](LICENSE). Keep original notices with any
 third-party material and add a matching entry in [REUSE.toml](REUSE.toml).
 The default metadata describes files created for this project.
-[Source notices](docs/releasing.md#source-notices)
+[Source notices](docs/contributors/releasing.md#source-notices)
 
 The repository contains relative links for agent discovery. On Windows, enable
 Git symlink checkout before cloning, or load the canonical skills and commands

@@ -173,4 +173,4 @@ Consumer builds exercise the conventions. [Contributor instructions](AGENTS.md)
 
 [How the Gradle Java Conventions came to be](docs/provenance.md)
 
-[Build and release](docs/releasing.md)
+[Build and release](docs/contributors/releasing.md)

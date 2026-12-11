@@ -44,7 +44,7 @@ project includes an agent skill grounded in the same commands and reports. For
 delivery, the build supports reproducible archives, and the release procedure
 ties staged plugin artifacts and their sources and JavaDoc to a checked
 version.
-[Agent workflow](../README.md#give-coding-agents-the-same-checks-as-ci) · [Build and release](releasing.md)
+[Agent workflow](../README.md#give-coding-agents-the-same-checks-as-ci) · [Build and release](contributors/releasing.md)
 
 ## Who can use it
 
